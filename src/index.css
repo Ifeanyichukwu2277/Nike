@@ -1,0 +1,106 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@100;200;300;400;500;600;700;800;900&family=Palanquin:wght@100;200;300;400;500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .max-container {
+    max-width: 1440px;
+    margin: 0 auto;
+  }
+
+  .input {
+    @apply sm:flex-1 max-sm:w-full text-base leading-normal text-slate-gray pl-5 max-sm:p-5 outline-none sm:border-none border max-sm:border-slate-gray max-sm:rounded-full;
+  }
+
+  .h1 {
+    @apply font-palanquin text-[2.5rem] font-bold leading-[3.25rem]
+           md:text-[2.75rem] md:leading-[3.75rem]
+           lg:text-[3.25rem] lg:leading-[4.0625rem]
+           xl:text-[3.75rem] xl:leading-[4.5rem];
+  }
+
+  .h2 {
+    @apply font-palanquin text-[1.75rem] leading-[2.5rem]
+           md:text-[2rem] md:leading-[2.5rem]
+           lg:text-[2.5rem] lg:leading-[3.5rem]
+           xl:text-[3rem] xl:leading-tight;
+  }
+
+  .h3 {
+    @apply font-palanquin text-[2rem] leading-normal md:text-[2.5rem];
+  }
+
+  .h4 {
+    @apply font-palanquin text-[2rem] leading-normal;
+  }
+
+  .h5 {
+    @apply font-palanquin text-2xl leading-normal;
+  }
+
+  .h6 {
+    @apply font-palanquin font-semibold text-lg leading-8;
+  }
+
+  .body-1 {
+    @apply font-montserrat text-[0.875rem] leading-[1.5rem]
+           md:text-[1rem] md:leading-[1.75rem]
+           lg:text-[1.25rem] lg:leading-8;
+  }
+
+  .body-2 {
+    @apply font-montserrat font-light text-[0.875rem] leading-6 md:text-base;
+  }
+
+  .caption {
+    @apply font-montserrat text-sm;
+  }
+
+  .tagline {
+    @apply font-montserrat font-light text-xs tracking-[0.15em] uppercase;
+  }
+
+  .quote {
+    @apply font-montserrat text-lg leading-normal;
+  }
+
+  .button {
+    @apply font-montserrat text-xs font-bold uppercase tracking-wider;
+  }
+}
+
+@layer utilities {
+  .padding {
+    @apply sm:px-16 px-8 sm:py-24 py-12;
+  }
+
+  .padding-x {
+    @apply sm:px-16 px-8;
+  }
+
+  .padding-y {
+    @apply sm:py-24 py-12;
+  }
+
+  .padding-l {
+    @apply sm:pl-16 pl-8;
+  }
+
+  .padding-r {
+    @apply sm:pr-16 pr-8;
+  }
+
+  .padding-t {
+    @apply sm:pt-24 pt-12;
+  }
+
+  .padding-b {
+    @apply sm:pb-24 pb-12;
+  }
+
+  .info-text {
+    @apply font-montserrat text-slate-gray text-lg leading-7;
+  }
+}
